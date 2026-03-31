@@ -4,8 +4,7 @@ lets more contribute to the project
 
 
 
-<<<<<<< HEAD
 I am fixing this bug. shatt you are not the developer
-=======
 I am fixing this bug. lets do it na..
->>>>>>> bugfix2
+
+I am ingesting batch data
